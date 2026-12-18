@@ -3,15 +3,15 @@
 	"id": "their-memorial",
 	"version": "${version}",
 	"name": "Their Memorial",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Have you ever wanted to honor your pets who have passed in Minecraft? First off, I'm sorry for your loss. This mod lets you with a simple resourcepack to put in a texture of your pet with a name and any of that mob with that name get your loved ones look.",
 	"authors": [
-		"Me!"
+		"TobinOakenshield (Toby Wasinger)"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/TobyRue/TheirMemorial/"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/their-memorial/icon.png",
 	"environment": "*",
 	"entrypoints": {

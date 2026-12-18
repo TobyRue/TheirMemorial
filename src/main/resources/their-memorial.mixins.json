@@ -3,7 +3,6 @@
 	"package": "io.github.tobyrue.their_memorial.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"WolfMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
@@ -12,6 +11,7 @@
 		"requireAnnotations": true
 	},
 	"client": [
+		"WolfMixin",
 		"CatRendererMixin",
 		"HorseMarkingLayerMixin",
 		"HorseRendererMixin",
